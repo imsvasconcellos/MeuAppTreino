@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Força Neural Ballet Bike</string>
+    <string name="title_activity_main">Força Neural Ballet Bike</string>
+    <string name="package_name">com.imsvasconcellos.meuapptreino</string>
+    <string name="custom_url_scheme">com.imsvasconcellos.meuapptreino</string>
+</resources>
