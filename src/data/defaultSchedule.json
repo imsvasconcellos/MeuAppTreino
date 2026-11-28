@@ -1,0 +1,278 @@
+{
+  "version": "1.0",
+  "cycleName": "Ciclo 1 - Força Neural, Ballet e Velocidade Bike",
+  "workHours": {
+    "start": "07:00",
+    "end": "16:00"
+  },
+  "commute": {
+    "distanceOneWayKm": 7.8,
+    "distanceTotalKm": 15.6,
+    "rainyDayRoutine": {
+      "title": "Rotina Dia de Chuva (15–20 min)",
+      "description": "Aproveite o tempo do deslocamento sem bike para proteger tornozelos e quadris.",
+      "items": [
+        "Mobilidade de tornozelo na parede (dorsiflexão) - 2x12 por lado",
+        "Fortalecimento intrínseco dos pés (doming / puxar toalha) - 3x10 por pé",
+        "Relevés lentos e controlados (subir 2s, descer 3s) - 3x8",
+        "Estabilização de quadril (clamshell ou rotação externa com elástico) - 2x12 por lado"
+      ]
+    }
+  },
+  "workoutBlocks": {
+    "forca_neural_base": {
+      "id": "forca_neural_base",
+      "name": "Bloco 1: Força Neural Base",
+      "durationMin": 55,
+      "focus": "Recrutamento neural, potência de arrancada e estabilidade de tornozelo",
+      "warmup": "5 min bike leve ou mobilidade articular + 2 a 3 séries progressivas de aquecimento no primeiro exercício.",
+      "exercises": [
+        {
+          "id": "agachamento_livre",
+          "name": "Agachamento Livre (Back Squat)",
+          "sets": 4,
+          "reps": "4 reps",
+          "intensity": "85% 1RM (1–2 reps na reserva)",
+          "restSeconds": 180,
+          "notes": "Desça com controle até a paralela e suba com máxima intenção de velocidade."
+        },
+        {
+          "id": "rdl",
+          "name": "Levantamento Terra Romeno (RDL)",
+          "sets": 4,
+          "reps": "5 reps",
+          "intensity": "Carga alta controlada (1–2 RIR)",
+          "restSeconds": 180,
+          "notes": "Coluna neutra, projete o quadril para trás e estenda com vigor. Fortalece cadeia posterior para arabesques e pedal."
+        },
+        {
+          "id": "panturrilha_smith",
+          "name": "Panturrilha Unilateral no Smith",
+          "sets": 4,
+          "reps": "5 reps/perna",
+          "intensity": "Pesado com controle",
+          "restSeconds": 120,
+          "notes": "Desça devagar em amplitude total e segure 2 segundos no relevé máximo."
+        },
+        {
+          "id": "complemento_postura_1",
+          "name": "Remada Curvada + Prancha Frontal (Complemento)",
+          "sets": 3,
+          "reps": "5 reps + 40s prancha",
+          "intensity": "Moderada/Firme",
+          "restSeconds": 90,
+          "notes": "Finalização de 10 min para equilíbrio postural."
+        }
+      ]
+    },
+    "potencia_ballet": {
+      "id": "potencia_ballet",
+      "name": "Bloco 2: Potência e Ballet",
+      "durationMin": 55,
+      "focus": "Explosão nos saltos, força unilateral e controle de core/quadril",
+      "warmup": "5 min mobilidade de quadril e tornozelos + saltitos leves preparatórios.",
+      "exercises": [
+        {
+          "id": "box_jump",
+          "name": "Salto na Caixa (Box Jump)",
+          "sets": 4,
+          "reps": "4 saltos",
+          "intensity": "Potência máxima (início do treino)",
+          "restSeconds": 150,
+          "notes": "Fazer sempre com o sistema nervoso descansado. Aterrissagem macia e silenciosa; desça passo a passo."
+        },
+        {
+          "id": "bulgaro",
+          "name": "Agachamento Búlgaro com Halteres",
+          "sets": 4,
+          "reps": "4 reps/perna",
+          "intensity": "Carga alta (1–2 RIR)",
+          "restSeconds": 150,
+          "notes": "Desça na vertical alinhando joelho e ponta do pé; suba de forma explosiva mantendo o quadril estável."
+        },
+        {
+          "id": "elevacao_pernas",
+          "name": "Elevação de Pernas na Barra Fixa",
+          "sets": 4,
+          "reps": "6 reps",
+          "intensity": "Controle total",
+          "restSeconds": 120,
+          "notes": "Ombros ativos, sem balançar o tronco, descida controlada em 3 segundos."
+        },
+        {
+          "id": "complemento_postura_2",
+          "name": "Puxada Alta/Barra Fixa + Rotação Externa Quadril",
+          "sets": 3,
+          "reps": "5 reps + 12/lado elástico",
+          "intensity": "Moderada/Firme",
+          "restSeconds": 90,
+          "notes": "Finalização de 10 min para postura e en dehors."
+        }
+      ]
+    },
+    "ferias_velocidade_academia": {
+      "id": "ferias_velocidade_academia",
+      "name": "Bloco 3: Férias e Força de Velocidade",
+      "durationMin": 55,
+      "focus": "Pico de potência na extensão de quadril para aceleração na bike",
+      "warmup": "5 min mobilidade + 2 séries progressivas na Trap Bar.",
+      "exercises": [
+        {
+          "id": "trap_bar",
+          "name": "Terra na Barra Hexagonal (Trap Bar)",
+          "sets": 5,
+          "reps": "3 reps",
+          "intensity": "85–90% 1RM",
+          "restSeconds": 210,
+          "notes": "Peito aberto, empurre o chão com força máxima para estender joelhos e quadris rapidamente."
+        },
+        {
+          "id": "hip_thrust",
+          "name": "Hip Thrust com Barra (Pausa no Topo)",
+          "sets": 4,
+          "reps": "5 reps",
+          "intensity": "Carga alta + 2s pausa no topo",
+          "restSeconds": 150,
+          "notes": "Empurre com explosão e sustente 2 segundos de contração máxima no topo."
+        },
+        {
+          "id": "remada_puxada_ferias",
+          "name": "Remada ou Puxada + Panturrilha Isométrica",
+          "sets": 3,
+          "reps": "5 reps + 30s isometria",
+          "intensity": "Firme",
+          "restSeconds": 90,
+          "notes": "Manutenção postural e rigidez tendínea."
+        }
+      ]
+    },
+    "sprints_bike": {
+      "id": "sprints_bike",
+      "name": "Treino de Sprints na Bike (Força-Velocidade)",
+      "durationMin": 25,
+      "focus": "Transferência direta de força neural para velocidade nos 7,8 km",
+      "warmup": "10 min de giro leve antes do primeiro tiro.",
+      "exercises": [
+        {
+          "id": "sprints_15s",
+          "name": "Sprints Curtos de Força-Velocidade",
+          "sets": 6,
+          "reps": "15 seg esforço máximo",
+          "intensity": "Máximo em marcha firme (trecho plano e seguro)",
+          "restSeconds": 180,
+          "notes": "Gire leve por 3 minutos entre cada sprint. Pode ser feito na volta para casa ou na ergométrica."
+        }
+      ]
+    }
+  },
+  "schedules": {
+    "aulas_ballet": {
+      "label": "Período de Aulas (Ballet 3x/sem)",
+      "days": {
+        "segunda": {
+          "bike": "Ida e volta em ritmo leve (Zona 2)",
+          "gymBlockId": "forca_neural_base",
+          "gymTime": "16:30",
+          "ballet": null,
+          "extra": "Lanche com carboidrato 45–60 min antes da academia."
+        },
+        "terca": {
+          "bike": "Ida e volta em ritmo leve (Zona 2)",
+          "gymBlockId": null,
+          "gymTime": null,
+          "ballet": "Aula de Ballet à noite",
+          "extra": "Foco em qualidade técnica sem fadiga de musculação."
+        },
+        "quarta": {
+          "bike": "Ida leve + Volta em ritmo forte (cadência 90+ rpm ou 4x 2min forte / 2min leve)",
+          "gymBlockId": null,
+          "gymTime": null,
+          "ballet": null,
+          "extra": "Dia sem academia para recuperação neural."
+        },
+        "quinta": {
+          "bike": "Ida e volta em ritmo leve (Zona 2)",
+          "gymBlockId": null,
+          "gymTime": null,
+          "ballet": "Aula de Ballet à noite",
+          "extra": "Hidratação e sono adequados."
+        },
+        "sexta": {
+          "bike": "Ida e volta em ritmo leve (Zona 2)",
+          "gymBlockId": "potencia_ballet",
+          "gymTime": "16:30",
+          "ballet": null,
+          "extra": "Começar sempre pelo Box Jump com foco total."
+        },
+        "sabado": {
+          "bike": "Livre / Descanso de deslocamento",
+          "gymBlockId": null,
+          "gymTime": null,
+          "ballet": "3ª Aula de Ballet",
+          "extra": "Se a 3ª aula for em outro dia útil, ajuste na aba Semana para não juntar com academia pesada."
+        },
+        "domingo": {
+          "bike": "Descanso total",
+          "gymBlockId": null,
+          "gymTime": null,
+          "ballet": null,
+          "extra": "Mobilidade leve de quadril/tornozelo + Reavaliação Semanal às 18h."
+        }
+      }
+    },
+    "ferias_ballet": {
+      "label": "Férias do Ballet",
+      "days": {
+        "segunda": {
+          "bike": "Ida e volta em ritmo leve (Zona 2)",
+          "gymBlockId": "forca_neural_base",
+          "gymTime": "16:30",
+          "ballet": null,
+          "extra": "Foco em velocidade na fase concêntrica."
+        },
+        "terca": {
+          "bike": "Ida leve + Volta com Sprints Curtos (6x15s)",
+          "gymBlockId": "sprints_bike",
+          "gymTime": "16:00",
+          "ballet": "15 min em casa: relevés lentos, controle de tornozelo e alongamento",
+          "extra": "Escolha um trecho plano e seguro para os tiros."
+        },
+        "quarta": {
+          "bike": "Ida e volta em ritmo leve (Zona 2)",
+          "gymBlockId": "potencia_ballet",
+          "gymTime": "16:30",
+          "ballet": null,
+          "extra": "Respeitar os descansos de 2,5 min."
+        },
+        "quinta": {
+          "bike": "Ida e volta em ritmo leve (recuperação ativa)",
+          "gymBlockId": null,
+          "gymTime": null,
+          "ballet": "15 min em casa: mobilidade de quadril e coluna",
+          "extra": "Dia de recuperação do sistema nervoso."
+        },
+        "sexta": {
+          "bike": "Ida e volta em ritmo leve (Zona 2)",
+          "gymBlockId": "ferias_velocidade_academia",
+          "gymTime": "16:30",
+          "ballet": null,
+          "extra": "Máximo foco em explosão na Trap Bar e Hip Thrust."
+        },
+        "sabado": {
+          "bike": "Pedal de velocidade sustentada (30–45 min em ritmo forte contínuo)",
+          "gymBlockId": null,
+          "gymTime": null,
+          "ballet": "Manutenção leve de flexibilidade",
+          "extra": "Manter cadência firme e postura estável."
+        },
+        "domingo": {
+          "bike": "Descanso total",
+          "gymBlockId": null,
+          "gymTime": null,
+          "ballet": null,
+          "extra": "Reavaliação Semanal às 18h."
+        }
+      }
+    }
+  }
+}

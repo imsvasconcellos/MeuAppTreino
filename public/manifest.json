@@ -1,0 +1,18 @@
+{
+  "name": "Treino: Força Neural, Ballet & Bike",
+  "short_name": "MeuAppTreino",
+  "description": "Acompanhamento de treino: Força Neural, Ballet e Velocidade na Bike",
+  "theme_color": "#020617",
+  "background_color": "#020617",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
